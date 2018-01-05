@@ -1,6 +1,6 @@
 ## Registration
 
-The first step is to using the Cashew SDK is to register a new user. This is accomplished by calling registerUserWithNameand passing in valid name, password, email, phone number and country code:
+The first step using the Cashew SDK is to register a new user. This is accomplished by calling registerUserWithNameand passing in valid name, password, email, phone number and country code:
 
 ```objc
 [CNMUserServices 
