@@ -82,7 +82,54 @@ Now that the conversation has been established, we can send messages to the cont
         }];
 
 ```
+## Scheduling a message
+A message can be scheduled for later date and time. This SelectDateViewController class will present a date picker. After choosing a date and time and tapping on done will add Schedule time to the current message.
 
+## Adding Attachment(s) to a message
+Attachment(s) can be added to a message. Phone's photo gallery will be opened. Single or multiple attachments can be selected. On tap of Done button all the selected attachments will be attached to current message.
+
+## Setting expiration duration to a message
+An expiration duration in minutes can be set to a message. The message will be deleted from the receiver's conversation after expiration duration ends. E.g. if expiry duration = 5 mins, then the message will be deleted from the receiver's conversation after 5 mins from the time receiver receives the message.
+
+## Setting Forward Restriction to a message
+A message can be restricted to be forwarded further by the receiver by setting Forward restriction flag to the current message. For this set the following property:
+
+```objc
+CNMMessageOptions = CNMMessageOptionsForwardRestricted
+```
+## Setting Acknowledgement request
+Receiver can be asked to acknowledg the received message by setting Acknowledgement request flag from sender side.
+
+```objc
+CNMMessageOptions = CNMMessageOptionsReadReceipt
+```
+
+## Setting Priority to a message
+A priority can be set to a message. Priority options are: Low, Medium, High, and Highest.
+
+```objc
+CNMMessageOptions = CNMMessageOptionsPriorityLow
+CNMMessageOptions = CNMMessageOptionsPriorityMedium
+CNMMessageOptions = CNMMessageOptionsPriorityHigh
+CNMMessageOptions = CNMMessageOptionsPriorityHigest
+```
+
+```objc
+[CNMMessagingServices sendNewMessage:messageToSend
+withAttachmentFilenames: self.multipleImagesFileNameArray
+withAttachmentsData: self.multipleImagesDataArray
+withScheduleTime:schedule_time
+options:options
+withExpirationDuration:expirationDuration
+forConversation:self.conversation
+withType:msgType
+withAttachmentTransferProgress:^(NSUInteger currentBytesTransferred, NSUInteger totalBytesToTransfer) {
+
+} withCompletion:^(NSError *error) {
+// Delete the attachments from local storage
+sendCompletion(error);
+}];
+```
 Below call will provide the unread count for each conversation
 
 ```objc

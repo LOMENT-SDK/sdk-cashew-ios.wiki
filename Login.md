@@ -38,3 +38,36 @@ At this point we need to understand a tiny bit about the Loment Cashew architect
 	 });
        }];
 ```
+
+## Change Password
+
+If we want to change the password, then we need to enter Current password and New password. In ChangePasswordVC class:
+
+```objc
+[CNMUserServices changepasswordForEmail:userName withCurrentPassword:oldPwd.text andNewPassword:nPwd.text withCompletion:^(CNMUser *user, NSError *error) {
+if(!error)
+{
+//Show success alert 
+} else
+{
+//Handle Failure
+}
+}];
+```
+
+## Forgot Password
+
+If we have forgotten the password, then using Forgot password where we have to pass Email ID.
+
+```objc
+[CNMUserServices recoverPasswordForEmail:self.emailTextField.text withCompletion:^(CNMUser *user, NSError *error)
+{
+dispatch_async(dispatch_get_main_queue(), ^{
+if (!error) {
+//Show success alert
+} else {
+//Handle failure
+}
+});
+}];
+
