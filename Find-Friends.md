@@ -1,6 +1,6 @@
 ## Suggested Friends
 
-All Cashew users from your Phone book can be listed as Suggested Friends. We have to get the Phone numbers and Email IDs from Phone book and make a service call:
+All Cashew users from your phone book can be listed as Suggested Friends. We get the phone numbers and email addresses from the phone book and make a service call:
 
 ```objc
 [CNMMessagingServices       searchForContactsWithEmailAddresses:@[@"matthew.schoen@lextech.com", @"joe.carroll@lextech.com"] andPhoneNumbers:@[@"16304209670",@"16302409670", @"447446955748"] withCompletion:^(NSArray *outgoingContacts, NSError *error) {
@@ -14,7 +14,7 @@ else {
 ```
 
 ## Requested Friends
-All the Cashew users' request can be listed using this service call:
+All the Cashew user requests can be listed using this service call:
 
 ```objc
 [CNMMessagingServices allContactRequestsCompletion:^(NSArray *friendRequest, NSError *error)
@@ -30,7 +30,7 @@ else
 }
 ```
 
-Friend request can be sent to a Suggested contact by making this service call:
+Friend request can be sent to a suggested contact by making this service call:
 
 ```objc
 
@@ -63,7 +63,7 @@ if(!error) {
 
 ```
 
-Friend request can be Rejected by making this service call:
+Friend request can be rejected by making this service call:
 
 ```objc
 
