@@ -10,5 +10,6 @@ The examples listed in this document target iOS and are listed in Objective C.
   * [Login & Account Creation](Login)
   * [Messaging](Messaging)
   * [Groups](Groups)
+  * [Find Friends](Find Friends)
 * Others
   * [[Appstore Submission]]
