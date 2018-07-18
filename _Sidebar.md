@@ -6,5 +6,4 @@
   * [Login & Account Creation](Login)
   * [Messaging](Messaging)
   * [Groups](Groups)
-  * [Find Friends](Find Friends)
 
