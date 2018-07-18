@@ -10,5 +10,6 @@ The examples listed in this document target iOS and are listed in Objective C.
   * [Login & Account Creation](Login)
   * [Messaging](Messaging)
   * [Groups](Groups) 
+  * [Find Friend](https://github.com/LOMENT-SDK/sdk-cashew-ios/wiki/Find-Friend)
 * Others
   * [[Appstore Submission]]
