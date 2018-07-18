@@ -6,4 +6,5 @@
   * [Login & Account Creation](Login)
   * [Messaging](Messaging)
   * [Groups](Groups)
+  * [Find Friend](https://github.com/LOMENT-SDK/sdk-cashew-ios/wiki/Find-Friend)
 
